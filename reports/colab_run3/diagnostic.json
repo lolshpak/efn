@@ -1,0 +1,696 @@
+{
+  "whole photo | Tesseract": {
+    "counts": {
+      "correct": 3,
+      "none": 9,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [
+          "2027-07-13"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [
+          "2026-10-23",
+          "2028-10-23"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [
+          "2026-11-19",
+          "2027-01-03"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "whole photo | EasyOCR": {
+    "counts": {
+      "correct": 4,
+      "none": 7,
+      "later (UNSAFE)": 1,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [
+          "2026-10-11",
+          "2027-07-13"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [
+          "2026-10-23",
+          "2028-10-23"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [
+          "2026-11-27",
+          "2026-12-18"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [
+          "2026-11-19",
+          "2027-01-03"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [
+          "2029-09-16"
+        ],
+        "outcome": "later (UNSAFE)"
+      }
+    ]
+  },
+  "locator 640 | Tesseract on crops": {
+    "counts": {
+      "correct": 1,
+      "none": 11,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [
+          "2027-04-16"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "locator 640 | EasyOCR on crops": {
+    "counts": {
+      "correct": 1,
+      "none": 11,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [
+          "2027-04-16"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "locator 960 | Tesseract on crops": {
+    "counts": {
+      "correct": 1,
+      "none": 11,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [
+          "2028-10-23"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "locator 960 | EasyOCR on crops": {
+    "counts": {
+      "correct": 2,
+      "none": 10,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [
+          "2027-07-13"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [
+          "2028-10-23"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "locator 1280 | Tesseract on crops": {
+    "counts": {
+      "correct": 1,
+      "none": 11,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [
+          "2027-01-03"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  },
+  "locator 1280 | EasyOCR on crops": {
+    "counts": {
+      "correct": 2,
+      "none": 10,
+      "later (UNSAFE)": 0,
+      "earlier": 0
+    },
+    "per_photo": [
+      {
+        "file": "own_02.jpg",
+        "truth": "2027-07-13",
+        "found": [
+          "2027-07-13"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_04.jpg",
+        "truth": "2028-10-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_05.jpg",
+        "truth": "2026-12-18",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_06.jpg",
+        "truth": "2027-09-23",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_07.jpg",
+        "truth": "2026-11-24",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_09.jpg",
+        "truth": "2027-01-03",
+        "found": [
+          "2027-01-03"
+        ],
+        "outcome": "correct"
+      },
+      {
+        "file": "own_10.jpg",
+        "truth": "2027-04-16",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_13.jpg",
+        "truth": "2026-10-17",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_15.jpg",
+        "truth": "2026-12-11",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_16.jpg",
+        "truth": "2027-04-06",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_18.jpg",
+        "truth": "2027-01-08",
+        "found": [],
+        "outcome": "none"
+      },
+      {
+        "file": "own_20.jpg",
+        "truth": "2027-09-26",
+        "found": [],
+        "outcome": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "n_held_out": 128,
+  "outcomes": {
+    "correct": 37,
+    "unreadable (no year/month read)": 82,
+    "wrong, read EARLIER (unsafe=no)": 2,
+    "wrong, read LATER (unsafe)": 3,
+    "wrong, same month/year but other day": 4
+  }
+}

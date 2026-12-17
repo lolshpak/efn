@@ -1,0 +1,109 @@
+{
+  "experiment": "own_photos_whole_image_ocr_v1",
+  "photos_scored": 12,
+  "labels_status": "DRAFT labels (not yet verified by the photographer)",
+  "method": "Tesseract on the whole photo at 1x and 2x, every dd.mm.yy(yy) found, expiry = latest date found",
+  "outcomes": {
+    "correct": 3,
+    "no date found (check by hand)": 9,
+    "read LATER than truth (unsafe)": 0,
+    "read EARLIER than truth": 0
+  },
+  "exact_match": 0.25,
+  "unsafe_rate": 0.0,
+  "per_photo": [
+    {
+      "file": "own_02.jpg",
+      "truth": "2027-07-13",
+      "guess": "2027-07-13",
+      "dates_found": [
+        "2027-07-13"
+      ],
+      "outcome": "correct"
+    },
+    {
+      "file": "own_04.jpg",
+      "truth": "2028-10-23",
+      "guess": "2028-10-23",
+      "dates_found": [
+        "2026-10-23",
+        "2028-10-23"
+      ],
+      "outcome": "correct"
+    },
+    {
+      "file": "own_05.jpg",
+      "truth": "2026-12-18",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_06.jpg",
+      "truth": "2027-09-23",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_07.jpg",
+      "truth": "2026-11-24",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_09.jpg",
+      "truth": "2027-01-03",
+      "guess": "2027-01-03",
+      "dates_found": [
+        "2026-11-19",
+        "2027-01-03"
+      ],
+      "outcome": "correct"
+    },
+    {
+      "file": "own_10.jpg",
+      "truth": "2027-04-16",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_13.jpg",
+      "truth": "2026-10-17",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_15.jpg",
+      "truth": "2026-12-11",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_16.jpg",
+      "truth": "2027-04-06",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_18.jpg",
+      "truth": "2027-01-08",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    },
+    {
+      "file": "own_20.jpg",
+      "truth": "2027-09-26",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)"
+    }
+  ],
+  "limitation": "only 12 photos: one photo moves a rate by 8 points; photos come from one person/place"
+}

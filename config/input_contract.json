@@ -1,0 +1,19 @@
+{
+  "contract_version": "date-crop-v1",
+  "model_package": "tesseract-5.3-date-baseline-v1",
+  "transform_id": "preprocessing-v1",
+  "allowed_formats": [
+    "jpg",
+    "png"
+  ],
+  "allowed_sources": [
+    "phone-app",
+    "test-sample"
+  ],
+  "minimum_width": 60,
+  "minimum_height": 20,
+  "minimum_sharpness": 250,
+  "warning_action": "route_for_review",
+  "error_action": "reject_input",
+  "maximum_upload_bytes": 10000000
+}

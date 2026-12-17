@@ -1,0 +1,31 @@
+{
+  "experiment": "date_ocr_baseline_v1",
+  "data": "510 cropped expiry-date images (Date-Real) with year/month/day annotations",
+  "evaluation": "128 images held out (random split, seed 42); 382 remaining images used only to sanity-check the parsing rules",
+  "model": "pretrained Tesseract OCR 5 (no training), OpenCV upscale + Otsu preprocessing, fixed rule-based date parser",
+  "metric": {
+    "name": "full-date exact match accuracy (held-out)",
+    "value": 0.2891
+  },
+  "held_out": {
+    "n": 128,
+    "full_date_exact_match": 0.2891,
+    "component_accuracy": {
+      "year": 0.3307,
+      "month": 0.3594,
+      "day": 0.304
+    },
+    "empty_ocr_output": 21
+  },
+  "development": {
+    "n": 382,
+    "full_date_exact_match": 0.2906,
+    "component_accuracy": {
+      "year": 0.3514,
+      "month": 0.357,
+      "day": 0.3389
+    },
+    "empty_ocr_output": 53
+  },
+  "limitation": "images are pre-cropped date regions, not full product photos; random split may place photos of the same product/label in both parts; small sample; date layout (D-M-Y vs Y-M-D) is guessed by rules"
+}

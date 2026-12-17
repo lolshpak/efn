@@ -1,0 +1,218 @@
+{
+  "experiment": "own_photos_locator_ocr_v1_gray",
+  "photos_scored": 12,
+  "labels_status": "DRAFT labels (not yet verified by the photographer)",
+  "method": "YOLO date locator (grayscale input) -> crop from full photo -> Tesseract; expiry = latest date found",
+  "outcomes": {
+    "correct": 0,
+    "no date found (check by hand)": 12,
+    "read LATER than truth (unsafe)": 0,
+    "read EARLIER than truth": 0
+  },
+  "exact_match": 0.0,
+  "unsafe_rate": 0.0,
+  "per_photo": [
+    {
+      "file": "own_02.jpg",
+      "truth": "2027-07-13",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_04.jpg",
+      "truth": "2028-10-23",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": [
+        {
+          "box": [
+            0.0,
+            673.7,
+            120.0,
+            704.3
+          ],
+          "conf": 0.516,
+          "dates": []
+        },
+        {
+          "box": [
+            347.6,
+            1260.4,
+            564.8,
+            1279.8
+          ],
+          "conf": 0.313,
+          "dates": []
+        },
+        {
+          "box": [
+            0.0,
+            770.1,
+            119.6,
+            802.4
+          ],
+          "conf": 0.208,
+          "dates": []
+        }
+      ]
+    },
+    {
+      "file": "own_05.jpg",
+      "truth": "2026-12-18",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_06.jpg",
+      "truth": "2027-09-23",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": [
+        {
+          "box": [
+            501.9,
+            474.2,
+            725.1,
+            501.6
+          ],
+          "conf": 0.339,
+          "dates": []
+        },
+        {
+          "box": [
+            497.3,
+            639.5,
+            704.1,
+            668.0
+          ],
+          "conf": 0.335,
+          "dates": []
+        },
+        {
+          "box": [
+            498.1,
+            659.1,
+            701.8,
+            688.1
+          ],
+          "conf": 0.284,
+          "dates": []
+        }
+      ]
+    },
+    {
+      "file": "own_07.jpg",
+      "truth": "2026-11-24",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_09.jpg",
+      "truth": "2027-01-03",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_10.jpg",
+      "truth": "2027-04-16",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_13.jpg",
+      "truth": "2026-10-17",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": [
+        {
+          "box": [
+            309.1,
+            714.8,
+            516.9,
+            756.4
+          ],
+          "conf": 0.68,
+          "dates": []
+        }
+      ]
+    },
+    {
+      "file": "own_15.jpg",
+      "truth": "2026-12-11",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": [
+        {
+          "box": [
+            297.6,
+            367.4,
+            731.9,
+            451.5
+          ],
+          "conf": 0.291,
+          "dates": []
+        },
+        {
+          "box": [
+            129.3,
+            1195.2,
+            536.6,
+            1279.7
+          ],
+          "conf": 0.27,
+          "dates": []
+        }
+      ]
+    },
+    {
+      "file": "own_16.jpg",
+      "truth": "2027-04-06",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": [
+        {
+          "box": [
+            324.2,
+            637.7,
+            529.8,
+            687.6
+          ],
+          "conf": 0.472,
+          "dates": []
+        }
+      ]
+    },
+    {
+      "file": "own_18.jpg",
+      "truth": "2027-01-08",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    },
+    {
+      "file": "own_20.jpg",
+      "truth": "2027-09-26",
+      "guess": null,
+      "dates_found": [],
+      "outcome": "no date found (check by hand)",
+      "boxes": []
+    }
+  ],
+  "limitation": "only 12 photos: one photo moves a rate by 8 points; photos come from one person/place"
+}
