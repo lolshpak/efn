@@ -65,7 +65,6 @@ Step-by-step guide: `docs/deploy_yandex_cloud.md`. Short version, on a fresh Ubu
 cd efn && bash deploy/setup_vm.sh            # installs, tests, starts the service (systemd)
 bash deploy/smoke_test.sh http://<public-ip>:8000   # from any computer: valid / rejected / review requests
 ```
-The service uses plain HTTP: upload only non-sensitive test images. Never commit `.env` or SSH keys.
 
 ## Own photos pilot
 20 phone photos of real packaging with DRAFT labels (`docs/own_photos.md`). `python3 src/eval_own_photos.py` runs whole-photo OCR on them
@@ -78,8 +77,8 @@ cross-validation (needs a Colab GPU; untested until run). The final test must st
 See `docs/experiments.md` for every experiment and result in one table.
 
 ## Not yet done / honest limits
-- The service was deployed and tested on one Yandex Cloud VM (Ubuntu 24.04, 2 vCPU, 4 GB RAM) on 2026-12-11 with all 3 demo requests behaving as expected (`reports/service_predictions_vm.jsonl`). It is a demo over plain HTTP, not a production setup; stop or delete the VM when finished.
-- Main data is cropped date regions. An extra package-photo dataset (date-area detection) is described in `docs/extra_dataset.md` but not used yet.
+- The service was deployed and tested on one Yandex Cloud VM (Ubuntu 24.04, 2 vCPU, 4 GB RAM) on 2026-12-11 with all 3 demo requests behaving as expected (`reports/service_predictions_vm.jsonl`). It is a demo over plain HTTP, not a production setup.
+- Main data is cropped date regions. 
 - Store removal rule is assumed (sell soon = within 7 days), not confirmed.
 - Sharpness threshold (250) and the 1% unsafe-misread threshold are placeholders.
 - Work was done by one person; no teammate has reproduced the runs.
